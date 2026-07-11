@@ -1,0 +1,49 @@
+Date,Event,Category,Impact_Type,Description
+1987-05-20,Start of Data Series,Market,Baseline,Beginning of historical price data collection
+1988-03-16,Piper Alpha Disaster,Supply,Negative,Major oil platform explosion in North Sea reducing production
+1990-08-02,Iraq Invades Kuwait,Geopolitical,Positive,Conflict creates supply concerns raising oil prices
+1991-01-17,Gulf War Begins,Geopolitical,Positive,Military conflict with major oil producers
+1991-02-28,Gulf War Ends,Geopolitical,Negative,Resolution of conflict reducing oil price premium
+1997-05-14,Asian Financial Crisis,Economic,Negative,Economic collapse in Asia reducing demand
+1998-09-23,OPEC Production Cut,Supply,Positive,OPEC reduces production to support prices
+1999-03-17,OPEC Increases Quota,Supply,Negative,Production increase reduces prices
+2000-12-08,Oil Price Spike,Market,Positive,Seasonal demand and OPEC cuts drive prices up
+2001-09-11,9/11 Terrorist Attacks,Geopolitical,Negative,Initial market shock and uncertainty
+2001-10-07,Afghanistan War Begins,Geopolitical,Negative,US invasion of Afghanistan amid oil market volatility
+2002-11-18,Iraq Tensions Rise,Geopolitical,Positive,Growing tensions before Iraq War increase prices
+2003-03-20,Iraq War Begins,Geopolitical,Positive,US-led invasion concerns boost oil prices
+2008-07-11,Oil Peaks at $147,Market,Positive,Highest Brent price on record driven by speculation
+2008-09-15,Lehman Brothers Collapse,Economic,Negative,Financial crisis triggers sharp economic downturn
+2008-12-15,Oil Falls Below $40,Market,Negative,Global recession reduces energy demand significantly
+2010-04-20,Deepwater Horizon Disaster,Supply,Negative,Major Gulf of Mexico oil spill and platform explosion
+2011-03-11,Japan Earthquake and Tsunami,Supply,Negative,Nuclear crisis and production disruptions
+2011-09-30,Libya Civil War Begins,Geopolitical,Positive,Conflict disrupts major African oil producer
+2012-06-28,EU Bans Iranian Oil,Economic,Positive,Sanctions reduce supply to market
+2014-06-19,Oil Begins Sharp Decline,Market,Negative,Shale revolution and OPEC refusal to cut production
+2014-11-27,OPEC Refuses Production Cut,Supply,Negative,Decision to maintain production floods market
+2015-01-20,Oil Falls Below $40,Market,Negative,Continued decline from oversupply
+2015-08-24,China Devalues Currency,Economic,Negative,Devaluation signals economic slowdown
+2016-01-20,Oil Falls Below $30,Market,Negative,Lowest prices in over a decade
+2016-02-11,OPEC Summit,Supply,Positive,Signals support for production stabilization
+2016-12-30,OPEC Production Cut Deal,Supply,Positive,OPEC and partners agree to cut production
+2017-05-25,Saudi Arabia Economic Crisis,Economic,Positive,Oil demand concerns push prices down initially
+2018-06-22,US Sanctions Iran,Economic,Positive,Sanctions reduce Iranian oil supply
+2018-10-03,Saudi Journalist Killing,Geopolitical,Positive,Tensions in Middle East amid sanctions
+2018-10-05,Oil Rises Above $85,Market,Positive,Supply concerns and sanctions drive rally
+2018-12-31,Oil Falls Below $45,Market,Negative,Global growth slowdown concerns reduce prices
+2019-09-14,Saudi Refinery Attacks,Supply,Positive,Houthi drone attacks on Saudi facilities
+2020-01-03,Qasem Soleimani Assassination,Geopolitical,Positive,US kills Iranian general raising tensions
+2020-03-06,Saudi-Russia Oil War,Supply,Negative,Price war between major producers floods market
+2020-04-20,Oil Prices Turn Negative,Market,Negative,Unprecedented event with storage concerns
+2020-04-27,US Oil Production Cuts,Supply,Positive,Producers cut output responding to crisis
+2020-05-01,OPEC Largest Cut Ever,Supply,Positive,Historic 10 million barrel daily production cut
+2021-01-20,Biden Inauguration,Policy,Negative,New US administration signals climate focus
+2021-04-13,Suez Canal Crisis,Supply,Negative,Ever Given ship blocks canal disrupting trade
+2021-07-06,Oil Rises Above $76,Market,Positive,Delta variant concerns and supply tightness
+2021-10-25,Energy Crisis Europe,Economic,Positive,European heating demands boost oil prices
+2022-02-24,Russia Invades Ukraine,Geopolitical,Positive,Major supply disruption from Russian sanctions
+2022-03-08,Oil Peaks Near $140,Market,Positive,War premium and sanctions create spike
+2022-06-14,Oil Begins Correction,Market,Negative,Recession fears and demand concerns
+2022-07-26,UK Prime Minister Resigns,Policy,Negative,Political uncertainty and energy policy questions
+2022-08-15,Biden Signs Climate Bill,Policy,Negative,Renewable energy investment signals reduced oil demand
+2022-09-30,End of Data Series,Market,Baseline,End of historical price data collection
